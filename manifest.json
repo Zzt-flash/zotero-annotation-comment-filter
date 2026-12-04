@@ -1,0 +1,15 @@
+{
+	"manifest_version": 2,
+	"name": "Annotation Comment Filter",
+	"version": "1.0.0",
+	"description": "Show only annotations that have a comment. Hides comment-less highlights in the items list.",
+	"homepage_url": "https://github.com/Zzt-flash/zotero-annotation-comment-filter",
+	"applications": {
+		"zotero": {
+			"id": "annotation-comment-filter@workbuddy",
+			"update_url": "https://raw.githubusercontent.com/Zzt-flash/zotero-annotation-comment-filter/main/updates.json",
+			"strict_min_version": "7.0",
+			"strict_max_version": "10.*"
+		}
+	}
+}

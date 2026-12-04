@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "annotation-comment-filter@workbuddy": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/Zzt-flash/zotero-annotation-comment-filter/releases/download/v1.0.0/zotero-annotation-comment-filter.xpi"
+        }
+      ]
+    }
+  }
+}
